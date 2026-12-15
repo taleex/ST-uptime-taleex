@@ -1,4 +1,4 @@
-# [📈 Live Status](https://taleex.github.io/ST-taleex-status): <!--live status--> **🟩 All systems operational**
+# [📈 Live Status](https://taleex.github.io/ST-uptime-taleex): <!--live status--> **🟩 All systems operational**
 
 This repository contains the open-source uptime monitor and status page for [Jorge Matos](https://taleex.github.io/ST-uptime-taleex), powered by [Upptime](https://github.com/upptime/upptime).
 
